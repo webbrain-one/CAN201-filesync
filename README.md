@@ -1,3 +1,5 @@
+
+
 <!-- ![image](https://user-images.githubusercontent.com/40193711/142806801-2899883a-2d33-4893-b2ea-a42e2e75c673.png) -->
 
 _本repo能给各位学弟学妹提供作业思路我非常开心，但是请注意，不要抄代码也不要卖代码，因为此repo已提交给学校的查重库，也已经提交给TA与教授。认真完成这个作业对代码能力是有很大提升的。有问题可以联系我：aruix@teaforence.com 。_
@@ -5,25 +7,6 @@ _本repo能给各位学弟学妹提供作业思路我非常开心，但是请注
 
 
 <h1> <center>Large Efficient Flexible and Trusty (LEFT) Files Sharing Report
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -50,7 +33,7 @@ The coursework requirements are as follows:
 1. all files or folders in the `./share` folder can be synchronized to the `peer`, after `peer`'s `ip` address is entered in the `main` function. Regardless of when the `peer` comes online and when the new files appear.
 2. During the transfer, if the file peer is down for any reason, after it comes online, the file can continue to be transferred according to the progress until the transfer is completed.
 3. After a file has been modified, the modified file can be transferred to the `peer`, so that the file remains consistent.
-5. When opening this application, if there is a `-encryption yes` option in the parameters, the whole process will be transferred using encryption.
+4. When opening this application, if there is a `-encryption yes` option in the parameters, the whole process will be transferred using encryption.
 5. All files transferred should be complete and error-free.
 
 ### 2.2 Background
